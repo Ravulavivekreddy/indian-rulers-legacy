@@ -12,3 +12,5 @@ Allow: /
 
 User-agent: *
 Allow: /
+
+Sitemap: https://indian-rulers-legacy.vercel.app/sitemap.xml

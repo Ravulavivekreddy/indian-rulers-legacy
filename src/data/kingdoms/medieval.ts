@@ -1,73 +1,71 @@
 import { Kingdom } from '../types';
 
-import qutbAibakImg from '../../assets/Qutb-ud-din Aibak.jpg';
-import iltutmishImg from '../../assets/Iltutmish.jpg';
-import raziaSultanaImg from '../../assets/Razia Sultana.jpg';
-import balbanImg from '../../assets/Ghiyas ud din Balban.jpg';
-import alauddinKhaljiImg from '../../assets/Alauddin Khalji.jpg';
-import muhammadTughluqImg from '../../assets/Muhammad bin Tughluq.jpg';
-import firozTughlaqImg from '../../assets/Firoz Shah Tughlaq.jpg';
-import ibrahimLodiImg from '../../assets/Ibrahim Lodi.jpg';
-import alaiDarwazaImg from '../../assets/Delhi Sultanate.jpg';
+import qutbAibakImg from '../../assets/qutb-ud-din-aibak.webp';
+import iltutmishImg from '../../assets/iltutmish.webp';
+import raziaSultanaImg from '../../assets/razia-sultana.webp';
+import balbanImg from '../../assets/ghiyas-ud-din-balban.webp';
+import alauddinKhaljiImg from '../../assets/alauddin-khalji.webp';
+import muhammadTughluqImg from '../../assets/muhammad-bin-tughluq.webp';
+import firozTughlaqImg from '../../assets/firoz-shah-tughlaq.webp';
+import ibrahimLodiImg from '../../assets/ibrahim-lodi.webp';
+import alaiDarwazaImg from '../../assets/delhi-sultanate.webp';
 // Removed import for missing Tughlaqabad Fort image
-// import tughlaqabadFortImg from '../../assets/Tughlaqabad Fort.jpg';
+// import tughlaqabadFortImg from '../../assets/tughlaqabad-fort.webp';
 
-import raoSihaImg from '../../assets/Rao Siha.jpg';
-import raoJodhaImg from '../../assets/Rao Jodha.jpg';
-import raoMaldeoImg from '../../assets/Rao Maldeo.jpg';
-import jaswantSinghImg from '../../assets/Maharaja Jaswant Singh.jpg';
-import ajitSinghImg from '../../assets/Maharaja Ajit Singh.jpg';
-import manSinghImg from '../../assets/Maharaja Man Singh.jpg';
+import raoSihaImg from '../../assets/rao-siha.webp';
+import raoJodhaImg from '../../assets/rao-jodha.webp';
+import raoMaldeoImg from '../../assets/rao-maldeo.webp';
+import jaswantSinghImg from '../../assets/maharaja-jaswant-singh.webp';
+import ajitSinghImg from '../../assets/maharaja-ajit-singh.webp';
+import manSinghImg from '../../assets/maharaja-man-singh.webp';
 
-import marwarEmpireImg from '../../assets/placeholder.svg';
 
-import ranaHammirImg from '../../assets/Rana Hammir.jpg';
-import ranaKumbhaImg from '../../assets/Rana Kumbha.jpg';
-import ranaSangaImg from '../../assets/Sanga.jpg';
-import maharanaPratapImg from '../../assets/Maharana Pratap.jpg';
-import ranaAmarSinghIImg from '../../assets/Rana Amar Singh I.jpg';
-import maharanaRajSinghIImg from '../../assets/Maharana Raj Singh I.jpg';
+import ranaHammirImg from '../../assets/rana-hammir.webp';
+import ranaKumbhaImg from '../../assets/rana-kumbha.webp';
+import ranaSangaImg from '../../assets/sanga.webp';
+import maharanaPratapImg from '../../assets/maharana-pratap.webp';
+import ranaAmarSinghIImg from '../../assets/rana-amar-singh-i.webp';
+import maharanaRajSinghIImg from '../../assets/maharana-raj-singh-i.webp';
 
-import akbarImg from '../../assets/Akbar.jpg';
-import baburImg from '../../assets/Babur.jpg';
-import humayunImg from '../../assets/Humayun.jpg';
-import jahangirImg from '../../assets/Jahangir.jpg';
-import shahJahanImg from '../../assets/Shah Jahan.jpg';
-import aurangzebImg from '../../assets/Aurangzeb.jpg';
-import bahadurShahIImg from '../../assets/Bahadur Shah I.jpg';
-import bahadurShahIIImg from '../../assets/Bahadur Shah II.jpg';
+import akbarImg from '../../assets/akbar.webp';
+import baburImg from '../../assets/babur.webp';
+import humayunImg from '../../assets/humayun.webp';
+import jahangirImg from '../../assets/jahangir.webp';
+import shahJahanImg from '../../assets/shah-jahan.webp';
+import aurangzebImg from '../../assets/aurangzeb.webp';
+import bahadurShahIImg from '../../assets/bahadur-shah-i.webp';
+import bahadurShahIIImg from '../../assets/bahadur-shah-ii.webp';
 
-import shivajiImg from '../../assets/shivaji.jpg';
-import sambhajiImg from '../../assets/Sambhaji.jpg';
-import rajaramImg from '../../assets/Rajaram.jpg';
-import shahuImg from '../../assets/Shahu.jpg';
-import bajiRaoIImg from '../../assets/Baji Rao I.jpg';
-import balajiBajiRaoImg from '../../assets/Balaji Baji Rao.jpg';
-import madhavraoIImg from '../../assets/Madhavrao I.jpg';
+import shivajiImg from '../../assets/shivaji.webp';
+import sambhajiImg from '../../assets/sambhaji.webp';
+import rajaramImg from '../../assets/rajaram.webp';
+import shahuImg from '../../assets/shahu.webp';
+import bajiRaoIImg from '../../assets/baji-rao-i.webp';
+import balajiBajiRaoImg from '../../assets/balaji-baji-rao.webp';
+import madhavraoIImg from '../../assets/madhavrao-i.webp';
 
-import hariharaIImg from '../../assets/Harihara I.jpg';
-import bukkaRayaIImg from '../../assets/Bukka Raya I.jpg';
-import hariharaIIImg from '../../assets/Harihara II.jpg';
-import devaRayaIImg from '../../assets/Deva Raya I.jpg';
-import devaRayaIIImg from '../../assets/Deva Raya I.jpg';
-import achyutaDevaRayaImg from '../../assets/Achyuta Deva Raya.jpg';
-import ramaRayaImg from '../../assets/Rama Raya.jpg';
-import krishnadevarayaImg from '../../assets/krishnadevaraya.jpg';
+import hariharaIImg from '../../assets/harihara-i.webp';
+import bukkaRayaIImg from '../../assets/bukka-raya-i.webp';
+import hariharaIIImg from '../../assets/harihara-ii.webp';
+import devaRayaIImg from '../../assets/deva-raya-i.webp';
+import achyutaDevaRayaImg from '../../assets/achyuta-deva-raya.webp';
+import ramaRayaImg from '../../assets/rama-raya.webp';
+import krishnadevarayaImg from '../../assets/krishnadevaraya.webp';
 
-import alauddinBahmanShahImg from '../../assets/Alauddin Bahman Shah.jpg';
-import muhammadShahIImg from '../../assets/Muhammad Shah I.jpg';
-import mujahidShahImg from '../../assets/Mujahid Shah.jpg';
-import firozShahBahmaniImg from '../../assets/Firoz Shah Bahmani.jpg';
-import ahmadShahIImg from '../../assets/Ahmad Shah I.jpg';
-import mahmudGawanImg from '../../assets/Mahmud Gawan.jpg';
+import alauddinBahmanShahImg from '../../assets/alauddin-bahman-shah.webp';
+import muhammadShahIImg from '../../assets/muhammad-shah-i.webp';
+import mujahidShahImg from '../../assets/mujahid-shah.webp';
+import firozShahBahmaniImg from '../../assets/firoz-shah-bahmani.webp';
+import ahmadShahIImg from '../../assets/ahmad-shah-i.webp';
+import mahmudGawanImg from '../../assets/mahmud-gawan.webp';
 
-import sukaphaImg from '../../assets/Sukaphaa.jpg';
-      import subinphaImg from '../../assets/Subinpha.jpeg';
-import sukangphaImg from '../../assets/Sukangpha.jpg';
-import pratapSinghaImg from '../../assets/Purandar Singha.jpg';
-import chakradhwajSinghaImg from '../../assets/Chakradhwaj Singha.jpg';
-import rudraSinghaImg from '../../assets/Rudra Singha.jpg';
-import purandarSinghaImg from '../../assets/Purandar Singha.jpg';
+import sukaphaImg from '../../assets/sukaphaa.webp';
+      import subinphaImg from '../../assets/subinpha.webp';
+import sukangphaImg from '../../assets/sukangpha.webp';
+import pratapSinghaImg from '../../assets/purandar-singha.webp';
+import chakradhwajSinghaImg from '../../assets/chakradhwaj-singha.webp';
+import rudraSinghaImg from '../../assets/rudra-singha.webp';
+import purandarSinghaImg from '../../assets/purandar-singha.webp';
 
 export const medievalKingdoms: Kingdom[] = [
   {
@@ -409,7 +407,7 @@ export const medievalKingdoms: Kingdom[] = [
         "Improved agriculture",
         "Expanded empire"
       ] },
-      { name: "Deva Raya II", reignStart: 1424, reignEnd: 1446, notable: "Military innovations", image: devaRayaIIImg, achievements: [
+      { name: "Deva Raya II", reignStart: 1424, reignEnd: 1446, notable: "Military innovations", achievements: [
         "Introduced military innovations",
         "Expanded empire",
         "Patronized arts and literature"

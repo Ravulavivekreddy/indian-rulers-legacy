@@ -1,71 +1,71 @@
 
 import { Kingdom } from '../types';
 
-import brihadeeswararTempleImg from '../../assets/Brihadeeswarar Temple.jpg';
-import gangaikondaCholapuramImg from '../../assets/Gangaikonda Cholapuram.jpg';
+import brihadeeswararTempleImg from '../../assets/brihadeeswarar-temple.webp';
+import gangaikondaCholapuramImg from '../../assets/gangaikonda-cholapuram.webp';
 
-import vijayalayaCholaImg from '../../assets/vijayalaya chola.jpg';
-import adityaIImg from '../../assets/aditya I.jpg';
-import rajarajaCholaIImg from '../../assets/rajaraja chola 1.jpg';
-import rajendraCholaIImg from '../../assets/rajendra chola I.jpg';
-import rajadhirajaCholaImg from '../../assets/rajadhiraja chola.jpg';
-import kulothungaCholaIImg from '../../assets/kulothunga chola I.jpg';
-import parantakaIImg from '../../assets/parabtaka_I.jpg';
+import vijayalayaCholaImg from '../../assets/vijayalaya-chola.webp';
+import adityaIImg from '../../assets/aditya-i.webp';
+import rajarajaCholaIImg from '../../assets/rajaraja-chola-1.webp';
+import rajendraCholaIImg from '../../assets/rajendra-chola-i.webp';
+import rajadhirajaCholaImg from '../../assets/rajadhiraja-chola.webp';
+import kulothungaCholaIImg from '../../assets/kulothunga-chola-i.webp';
+import parantakaIImg from '../../assets/parabtaka-i.webp';
 
-import SimhavishnuImg from '../../assets/Simhavishnu.jpg';
-import mahendravarmanImg from '../../assets/mahendravarman.jpg';
-import narasimhavarmanImg from '../../assets/narasimhavarman.jpg';
-import mahendravarmaIIImg from '../../assets/mahendravarma_II.jpg';
-import parabtakaIImg from '../../assets/parabtaka_I.jpg';
-import panchaRathasImg from '../../assets/Pancha Rathas.jpg';
-import shoreTempleImg from '../../assets/Shore Temple.jpg';
-import narasimhavarmaIIImg from '../../assets/narasimhavarma II.jpg';
+import SimhavishnuImg from '../../assets/simhavishnu.webp';
+import mahendravarmanImg from '../../assets/mahendravarman.webp';
+import narasimhavarmanImg from '../../assets/narasimhavarman.webp';
+import mahendravarmaIIImg from '../../assets/mahendravarma-ii.webp';
+import parabtakaIImg from '../../assets/parabtaka-i.webp';
+import panchaRathasImg from '../../assets/pancha-rathas.webp';
+import shoreTempleImg from '../../assets/shore-temple.webp';
+import narasimhavarmaIIImg from '../../assets/narasimhavarma-ii.webp';
 
-import simhavishnuKingImg from '../../assets/Simhavishnu.jpg';
-import mahendravarmanKingImg from '../../assets/mahendravarman.jpg';
-import narasimhavarmanKingImg from '../../assets/narasimhavarman.jpg';
-import mahendravarmaIIKingImg from '../../assets/mahendravarma_II.jpg';
-import parabtakaIKingImg from '../../assets/parabtaka_I.jpg';
-import narasimhavarmaIIKingImg from '../../assets/narasimhavarma II.jpg';
+import simhavishnuKingImg from '../../assets/simhavishnu.webp';
+import mahendravarmanKingImg from '../../assets/mahendravarman.webp';
+import narasimhavarmanKingImg from '../../assets/narasimhavarman.webp';
+import mahendravarmaIIKingImg from '../../assets/mahendravarma-ii.webp';
+import parabtakaIKingImg from '../../assets/parabtaka-i.webp';
+import narasimhavarmaIIKingImg from '../../assets/narasimhavarma-ii.webp';
 
-import chandraguptaIImg from '../../assets/chandragupta I.jpg';
-import samudraguptaImg from '../../assets/samudraguptha.jpg';
-import chandraptugaIIImg from '../../assets/chandragupta.jpg';
-import kumaraguptaImg from '../../assets/kumaragupta.jpg';
-import skandaguptaImg from '../../assets/skandaguptha.jpg';
-import puruguptaImg from '../../assets/purugupta.jpg';
-import narasimhaguptaImg from '../../assets/narasimhaguptha.jpg';
+import chandraguptaIImg from '../../assets/chandragupta-i.webp';
+import samudraguptaImg from '../../assets/samudraguptha.webp';
+import chandraptugaIIImg from '../../assets/chandragupta.webp';
+import kumaraguptaImg from '../../assets/kumaragupta.webp';
+import skandaguptaImg from '../../assets/skandaguptha.webp';
+import puruguptaImg from '../../assets/purugupta.webp';
+import narasimhaguptaImg from '../../assets/narasimhaguptha.webp';
 
-import chandraguptaImg from '../../assets/chandragupta.jpg';
-import chandraguptaMauryaImg from '../../assets/chandragupta-maurya.jpg';
-import ashokaGreatImg from '../../assets/ashoka-great.jpg';
+import chandraguptaImg from '../../assets/chandragupta.webp';
+import chandraguptaMauryaImg from '../../assets/chandragupta-maurya.webp';
+import ashokaGreatImg from '../../assets/ashoka-great.webp';
 
-import brihadrathaImg from '../../assets/brihadratha.jpg';
-/* import brihadrathaImg from '../../assets/brihadratha.jpg'; */
+import brihadrathaImg from '../../assets/brihadratha.webp';
+/* import brihadrathaImg from '../../assets/brihadratha.webp'; */
 
 
-import bindusaraImg from '../../assets/bindusara.jpg';
-import dasharathaMauryaImg from '../../assets/dasharatha Maurya.jpg';
-import sampratiImg from '../../assets/samprati.jpg'; 
-import shalishukaImg from '../../assets/shalishuka.jpeg'; 
+import bindusaraImg from '../../assets/bindusara.webp';
+import dasharathaMauryaImg from '../../assets/dasharatha-maurya.webp';
+import sampratiImg from '../../assets/samprati.webp'; 
+import shalishukaImg from '../../assets/shalishuka.webp'; 
 
 export const ancientKingdoms: Kingdom[] = [
   {
     id: "maurya",
     name: "Mauryan Empire",
     dynasty: "Maurya",
-    startYear: 321,
-    endYear: 185,
+    startYear: -321,
+    endYear: -185,
     period: "Ancient",
     capital: "Pataliputra (Patna)",
     rulers: [
-      { name: "Chandragupta Maurya", reignStart: 321, reignEnd: 297, notable: "Founder of the empire", image: chandraguptaMauryaImg },
-      { name: "Bindusara", reignStart: 297, reignEnd: 272, notable: "Expanded empire southward",image: bindusaraImg },
-      { name: "Ashoka the Great", reignStart: 268, reignEnd: 232, notable: "Buddhist conversion after Kalinga War", image: ashokaGreatImg },
-      { name: "Dasharatha Maurya", reignStart: 232, reignEnd: 224, notable: "Grandson of Ashoka",image: dasharathaMauryaImg },
-      { name: "Samprati", reignStart: 224, reignEnd: 215, notable: "Promoted Jainism", image: sampratiImg },
-      { name: "Shalishuka", reignStart: 215, reignEnd: 202, notable: "Later Mauryan ruler" , image: shalishukaImg },
-      { name: "Brihadratha", reignStart: 202, reignEnd: 185, notable: "Last Mauryan emperor" , image: brihadrathaImg }
+      { name: "Chandragupta Maurya", reignStart: -321, reignEnd: -297, notable: "Founder of the empire", image: chandraguptaMauryaImg },
+      { name: "Bindusara", reignStart: -297, reignEnd: -272, notable: "Expanded empire southward",image: bindusaraImg },
+      { name: "Ashoka the Great", reignStart: -268, reignEnd: -232, notable: "Buddhist conversion after Kalinga War", image: ashokaGreatImg },
+      { name: "Dasharatha Maurya", reignStart: -232, reignEnd: -224, notable: "Grandson of Ashoka",image: dasharathaMauryaImg },
+      { name: "Samprati", reignStart: -224, reignEnd: -215, notable: "Promoted Jainism", image: sampratiImg },
+      { name: "Shalishuka", reignStart: -215, reignEnd: -202, notable: "Later Mauryan ruler" , image: shalishukaImg },
+      { name: "Brihadratha", reignStart: -202, reignEnd: -185, notable: "Last Mauryan emperor" , image: brihadrathaImg }
     ],
     territory: { lat: 25.6, lng: 85.1, x: 420, y: 390 },
     color: "heritage-gold",
@@ -110,7 +110,7 @@ export const ancientKingdoms: Kingdom[] = [
     id: "chola",
     name: "Chola Empire",
     dynasty: "Chola",
-    startYear: 300,
+    startYear: 848,
     endYear: 1279,
     period: "Ancient",
     capital: "Thanjavur",
@@ -347,11 +347,6 @@ export const ancientKingdoms: Kingdom[] = [
         description: "A group of monolithic rock-cut temples at Mahabalipuram, representing the architectural brilliance of the Pallava dynasty."
       },
       {
-        name: "Parabtaka I",
-        image: parabtakaIImg,
-        description: "An important Pallava ruler known for his contributions to architecture and temple building."
-      },
-      {
         name: "Shore Temple",
         image: shoreTempleImg,
         description: "A UNESCO World Heritage Site, the Shore Temple is a structural temple built with granite blocks, overlooking the Bay of Bengal."
@@ -362,14 +357,14 @@ export const ancientKingdoms: Kingdom[] = [
     id: "satavahana",
     name: "Satavahana Empire",
     dynasty: "Satavahana",
-    startYear: 230,
+    startYear: -230,
     endYear: 220,
     period: "Ancient",
     capital: "Amaravati",
     rulers: [
-      { name: "Simuka", reignStart: 230, reignEnd: 207, notable: "Founder of Satavahana dynasty" },
-      { name: "Krishna", reignStart: 207, reignEnd: 196, notable: "Expanded into Malwa" },
-      { name: "Satakarni I", reignStart: 196, reignEnd: 186, notable: "First to use title Satakarni" },
+      { name: "Simuka", reignStart: -230, reignEnd: -207, notable: "Founder of Satavahana dynasty" },
+      { name: "Krishna", reignStart: -207, reignEnd: -196, notable: "Expanded into Malwa" },
+      { name: "Satakarni I", reignStart: -196, reignEnd: -186, notable: "First to use title Satakarni" },
       { name: "Gautamiputra Satakarni", reignStart: 106, reignEnd: 130, notable: "Greatest Satavahana ruler" },
       { name: "Vashishtiputra Pulumayi", reignStart: 130, reignEnd: 158, notable: "Son of Gautamiputra" },
       { name: "Yajna Sri Satakarni", reignStart: 174, reignEnd: 203, notable: "Last great Satavahana ruler" }

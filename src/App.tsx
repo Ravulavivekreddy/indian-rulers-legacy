@@ -1,34 +1,31 @@
-
-import { Toaster } from "@/components/ui/toaster";
-import { Toaster as Sonner } from "@/components/ui/sonner";
+import { lazy } from "react";
+import { BrowserRouter, Route, Routes } from "react-router-dom";
 import { TooltipProvider } from "@/components/ui/tooltip";
-import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
-import { BrowserRouter, Routes, Route } from "react-router-dom";
+import Layout from "@/components/layout/Layout";
 import Index from "./pages/Index";
-import About from "./pages/About";
-import Timeline from "./pages/Timeline";
-import KingdomDetail from "./pages/KingdomDetail";
-import NotFound from "./pages/NotFound";
 
-const queryClient = new QueryClient();
+// The home page ships in the main bundle; other routes load on demand.
+const Explore = lazy(() => import("./pages/Explore"));
+const Timeline = lazy(() => import("./pages/Timeline"));
+const KingdomDetail = lazy(() => import("./pages/KingdomDetail"));
+const About = lazy(() => import("./pages/About"));
+const NotFound = lazy(() => import("./pages/NotFound"));
 
 const App = () => (
-  <QueryClientProvider client={queryClient}>
-    <TooltipProvider>
-      <Toaster />
-      <Sonner />
-      <BrowserRouter>
-        <Routes>
+  <TooltipProvider delayDuration={150}>
+    <BrowserRouter>
+      <Routes>
+        <Route element={<Layout />}>
           <Route path="/" element={<Index />} />
-          <Route path="/about" element={<About />} />
+          <Route path="/explore" element={<Explore />} />
           <Route path="/timeline" element={<Timeline />} />
           <Route path="/kingdom/:kingdomId" element={<KingdomDetail />} />
-          {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
+          <Route path="/about" element={<About />} />
           <Route path="*" element={<NotFound />} />
-        </Routes>
-      </BrowserRouter>
-    </TooltipProvider>
-  </QueryClientProvider>
+        </Route>
+      </Routes>
+    </BrowserRouter>
+  </TooltipProvider>
 );
 
 export default App;

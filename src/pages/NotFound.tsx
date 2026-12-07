@@ -1,24 +1,26 @@
-import { useLocation } from "react-router-dom";
-import { useEffect } from "react";
+import { Link, useLocation } from "react-router-dom";
+import { Compass, Home } from "lucide-react";
+import { usePageMeta } from "@/hooks/use-page";
 
 const NotFound = () => {
-  const location = useLocation();
-
-  useEffect(() => {
-    console.error(
-      "404 Error: User attempted to access non-existent route:",
-      location.pathname
-    );
-  }, [location.pathname]);
+  const { pathname } = useLocation();
+  usePageMeta("Page not found");
 
   return (
-    <div className="min-h-screen flex items-center justify-center bg-gray-100">
-      <div className="text-center">
-        <h1 className="text-4xl font-bold mb-4">404</h1>
-        <p className="text-xl text-gray-600 mb-4">Oops! Page not found</p>
-        <a href="/" className="text-blue-500 hover:text-blue-700 underline">
-          Return to Home
-        </a>
+    <div className="mx-auto flex min-h-[80vh] max-w-xl flex-col items-center justify-center gap-6 px-4 pt-16 text-center">
+      <p className="font-playfair text-8xl font-semibold text-gradient">404</p>
+      <h1 className="text-3xl font-semibold">This page was lost to history</h1>
+      <p className="text-muted-foreground">
+        There's nothing at <code className="rounded bg-white/5 px-1.5 py-0.5 text-sm">{pathname}</code>. It may have been
+        moved, or the link is mistyped.
+      </p>
+      <div className="flex flex-wrap justify-center gap-3">
+        <Link to="/" className="inline-flex items-center gap-2 rounded-full bg-primary px-5 py-2.5 font-semibold text-primary-foreground">
+          <Home className="h-4 w-4" /> Go home
+        </Link>
+        <Link to="/explore" className="inline-flex items-center gap-2 rounded-full border border-white/15 px-5 py-2.5 font-semibold hover:bg-white/5">
+          <Compass className="h-4 w-4" /> Explore
+        </Link>
       </div>
     </div>
   );

@@ -1,13 +1,13 @@
 import { Kingdom } from '../types';
 
-import tipuSultanImg from '../../assets/Tipu Sultan.jpg';
-import hyderAliImg from '../../assets/Hyder Ali.jpg';
-import sikhEmpireImg from '../../assets/Sikh Empire.jpg';
-import maharajaRanjitSinghImg from '../../assets/Maharaja Ranjit Singh.jpg';
-import kharakSinghImg from '../../assets/Kharak Singh.jpg';
-import nauNihalSinghImg from '../../assets/Nau Nihal Singh.jpg';
-import sherSinghImg from '../../assets/Sher Singh.jpg';
-import duleepSinghImg from '../../assets/Duleep Singh.jpg';
+import tipuSultanImg from '../../assets/tipu-sultan.webp';
+import hyderAliImg from '../../assets/hyder-ali.webp';
+import sikhEmpireImg from '../../assets/sikh-empire.webp';
+import maharajaRanjitSinghImg from '../../assets/maharaja-ranjit-singh.webp';
+import kharakSinghImg from '../../assets/kharak-singh.webp';
+import nauNihalSinghImg from '../../assets/nau-nihal-singh.webp';
+import sherSinghImg from '../../assets/sher-singh.webp';
+import duleepSinghImg from '../../assets/duleep-singh.webp';
 
 export const modernKingdoms: Kingdom[] = [
   {

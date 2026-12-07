@@ -128,14 +128,29 @@ const config: Config = {
           '50%': {
             transform: 'translateY(-10px)'
           }
+        },
+        'ken-burns': {
+          '0%': { transform: 'scale(1.05)' },
+          '100%': { transform: 'scale(1.15)' }
+        },
+        'spin-slow': {
+          to: { transform: 'rotate(360deg)' }
+        },
+        'pop': {
+          '0%': { transform: 'scale(0.6)', opacity: '0' },
+          '50%': { transform: 'scale(1.15)', opacity: '1' },
+          '100%': { transform: 'scale(1)', opacity: '1' }
         }
       },
       animation: {
         'accordion-down': 'accordion-down 0.2s ease-out',
         'accordion-up': 'accordion-up 0.2s ease-out',
-        'fade-in': 'fade-in 0.6s ease-out',
-        'scale-in': 'scale-in 0.4s ease-out',
-        'float': 'float 6s ease-in-out infinite'
+        'fade-in': 'fade-in 0.6s ease-out both',
+        'scale-in': 'scale-in 0.4s ease-out both',
+        'float': 'float 6s ease-in-out infinite',
+        'ken-burns': 'ken-burns 18s ease-out both',
+        'spin-slow': 'spin-slow 8s linear infinite',
+        'pop': 'pop 0.35s ease-out both'
       }
     }
   },
