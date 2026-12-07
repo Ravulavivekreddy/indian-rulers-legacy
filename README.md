@@ -1,5 +1,7 @@
 # Indian Rulers Legacy
 
+**Live demo:** https://indian-rulers-legacy.vercel.app
+
 A web app about the kingdoms and rulers of India: browse kingdoms by era, open a kingdom to see its rulers and architecture, and follow a timeline.
 
 ## Features
