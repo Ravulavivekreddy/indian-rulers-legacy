@@ -21,7 +21,7 @@ import panchaRathasImg from '../../assets/Pancha Rathas.jpg';
 import shoreTempleImg from '../../assets/Shore Temple.jpg';
 import narasimhavarmaIIImg from '../../assets/narasimhavarma II.jpg';
 
-import simhavishnuKingImg from '../../assets/simhavishnu.jpg';
+import simhavishnuKingImg from '../../assets/Simhavishnu.jpg';
 import mahendravarmanKingImg from '../../assets/mahendravarman.jpg';
 import narasimhavarmanKingImg from '../../assets/narasimhavarman.jpg';
 import mahendravarmaIIKingImg from '../../assets/mahendravarma_II.jpg';

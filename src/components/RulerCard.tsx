@@ -26,9 +26,9 @@ import samudraguptaImg from '@/assets/samudraguptha.jpg';
 import chandraptugaIIImg from '@/assets/chandragupta.jpg';
 import skandaguptaImg from '@/assets/skandaguptha.jpg';
 import kumaraguptaImg from '@/assets/kumaragupta.jpg';
-import vishnuguptaImg from '@/assets/Vishnugupta.jpg';
+import vishnuguptaImg from '@/assets/placeholder.svg';
 import puruguptaImg from '@/assets/purugupta.jpg';
-import ghatotkachaImg from '@/assets/Ghatotkacha.jpg';
+import ghatotkachaImg from '@/assets/placeholder.svg';
 import narasimhaguptaImg from '@/assets/narasimhaguptha.jpg';
 
 
@@ -57,7 +57,7 @@ import raoMaldeoImg from '@/assets/Rao Maldeo.jpg';
 import jaswantSinghImg from '@/assets/Maharaja Jaswant Singh.jpg';
 import ajitSinghImg from '@/assets/Maharaja Ajit Singh.jpg';
 import manSinghImg from '@/assets/Maharaja Man Singh.jpg';
-import marwarEmpireImg from '@/assets/Marwar.jpg';
+import marwarEmpireImg from '@/assets/placeholder.svg';
 
 // Mewar Images
 import ranaHammirImg from '@/assets/Rana Hammir.jpg';
@@ -96,7 +96,7 @@ import bukkaRayaIImg from '@/assets/Bukka Raya I.jpg';
 import hariharaIIImg from '@/assets/Harihara II.jpg';
 import devaRayaIImg from '@/assets/Deva Raya I.jpg';
 /* Removed import of missing asset */
-// import devaRayaIIImg from '@/assets/Deva Raya II.jpg';
+// import devaRayaIIImg from '@/assets/placeholder.svg';
 import achyutaDevaRayaImg from '@/assets/Achyuta Deva Raya.jpg';
 import ramaRayaImg from '@/assets/Rama Raya.jpg';
 import krishnadevarayaImg from '@/assets/krishnadevaraya.jpg';

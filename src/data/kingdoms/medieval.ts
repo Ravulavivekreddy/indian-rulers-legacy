@@ -19,7 +19,7 @@ import jaswantSinghImg from '../../assets/Maharaja Jaswant Singh.jpg';
 import ajitSinghImg from '../../assets/Maharaja Ajit Singh.jpg';
 import manSinghImg from '../../assets/Maharaja Man Singh.jpg';
 
-import marwarEmpireImg from '../../assets/Marwar.jpg';
+import marwarEmpireImg from '../../assets/placeholder.svg';
 
 import ranaHammirImg from '../../assets/Rana Hammir.jpg';
 import ranaKumbhaImg from '../../assets/Rana Kumbha.jpg';
@@ -62,7 +62,7 @@ import ahmadShahIImg from '../../assets/Ahmad Shah I.jpg';
 import mahmudGawanImg from '../../assets/Mahmud Gawan.jpg';
 
 import sukaphaImg from '../../assets/Sukaphaa.jpg';
-      import subinphaImg from '../../assets/Subinpha.jpg';
+      import subinphaImg from '../../assets/Subinpha.jpeg';
 import sukangphaImg from '../../assets/Sukangpha.jpg';
 import pratapSinghaImg from '../../assets/Purandar Singha.jpg';
 import chakradhwajSinghaImg from '../../assets/Chakradhwaj Singha.jpg';
